@@ -1,0 +1,17 @@
+[project]
+name = "qrcode-doi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asgiref>=3.7.2",
+    "django>=5.0",
+    "image>=1.5.33",
+    "pillow>=10.1.0",
+    "pypng>=0.20220715.0",
+    "qrcode>=7.4.2",
+    "six>=1.16.0",
+    "sqlparse>=0.4.4",
+    "typing-extensions>=4.8.0",
+]
